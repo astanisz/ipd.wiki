@@ -55,4 +55,9 @@ Every pixel describes an average results for:
 * 0.001 mutation probability
 
 ### Average payoffs
-[[images/alpha02_delta055.jpg]]
+<img src="/astanisz/ipd/wiki/images/alpha02delta02.jpg" align="left" height="33%" width="33%" >
+<img src="/astanisz/ipd/wiki/images/alpha031_delta031" align="left" height="33%" width="33%" >
+<img src="/astanisz/ipd/wiki/images/alpha02_delta055.jpg" align="left" height="33%" width="33%" >
+
+<img src="/astanisz/ipd/wiki/images/alpha05delta08.jpg" align="left" height="50%" width="50%" >
+<img src="/astanisz/ipd/wiki/images/alpha035delta08.jpg" align="left" height="50%" width="50%" >
