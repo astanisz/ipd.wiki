@@ -47,3 +47,10 @@ Happens with fixed probability for all players.
 
 # **Simulation results**
 
+![](images/cooperation_30_runs_avg_10000_iters)
+
+Every pixel descripes an average results for:
+* 10000 iterations,
+* 1000 as population size,
+* 0.001 mutation probability
+
