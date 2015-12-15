@@ -6,12 +6,12 @@ Algorithm is based on http://www.evolbio.mpg.de/~garcia/preprints/11.pdf paper.
 ### Input parameters:
 * **&delta;** - game continuation probability
 * **&alpha;** - population structure probability
-* **iterations_number** - how many times an evolution will be repeated.
+* **steps_number** - how many times an evolution will be repeated.
 
 ### Pseudocode:
 ``` c++
     init_population()
-    for(i=0; i<iterations_number; i++) {
+    for(i=0; i<steps_number; i++) {
         match_players()
         play_repeated_game() 
         reproduction()
@@ -50,8 +50,9 @@ Happens with fixed probability for all players.
 [[images/cooperation_30_runs_avg_10000_iters.png]]
 
 Every pixel descripes an average results for:
-* 10000 iterations,
+* 10000 steps,
 * 1000 as population size,
 * 0.001 mutation probability
 
-[[images/payoff.jpg]]
+### Average payoffs
+[[images/alpha02_delta055.jpg]]
