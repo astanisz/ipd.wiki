@@ -36,7 +36,7 @@ Used payoff matrix (per one round):
 
 #### 3. reproduction()
 
-Individuals for next generation are created in pairs. For the first individual in pair, every player from a parent population can be a parent with a probability proportional to payoff. With probability **&alpha;** a parent of the first individual can be also a parent of the second individual. With probability **1-&alpha;** parent of the second individual is chosen analogously as for the first one.
+Individuals for next generation are created in pairs. For the first individual in pair, every player from a parent population can be a parent with a probability proportional to payoff. With probability **&alpha;** a parent of the first individual is also a parent of the second individual. With probability **1-&alpha;** parent of the second individual is chosen analogously as for the first one.
 
 #### 4. mutation()
 
