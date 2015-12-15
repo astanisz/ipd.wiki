@@ -47,3 +47,4 @@ Happens with fixed probability for all players.
 
 # **Simulation results**
 
+[[images/cooperation_30_runs_avg_10000_iters]]
