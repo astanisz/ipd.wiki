@@ -47,4 +47,4 @@ Happens with fixed probability for all players.
 
 # **Simulation results**
 
-![](ipd/master/images/cooperation_30_runs_avg_10000_iters)
+![](images/cooperation_30_runs_avg_10000_iters)
