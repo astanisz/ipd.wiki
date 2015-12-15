@@ -46,3 +46,4 @@ If a state is added, it is located after randomly selected state from strategy. 
 Happens with fixed probability for all players.
 
 # **Simulation results**
+
