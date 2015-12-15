@@ -55,11 +55,18 @@ Every pixel describes an average results for:
 * 0.001 mutation probability
 
 ### Average payoffs
+
+Results of simulations with parameters:
+
+* 200 as population size
+* 100000 steps
+* 0.001 mutation probability
+
 <img src="/astanisz/ipd/wiki/images/alpha02delta02.jpg" align="left" height="45%" width="45%" >
 <img src="/astanisz/ipd/wiki/images/alpha031_delta031.jpg" align="left" height="45%" width="45%" >
 
 
-<img src="/astanisz/ipd/wiki/images/alpha02delta055.jpg"  height="45%" width="45%" >
+ <img src="/astanisz/ipd/wiki/images/alpha02delta055.jpg"  height="45%" width="45%" > 
 
 <img src="/astanisz/ipd/wiki/images/alpha05delta08.jpg" align="left" height="50%" width="45%" >
 <img src="/astanisz/ipd/wiki/images/alpha035delta08.jpg" align="left" height="50%" width="45%" >
