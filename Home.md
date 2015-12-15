@@ -49,7 +49,7 @@ Happens with fixed probability for all players.
 
 [[images/cooperation_30_runs_avg_10000_iters.png]]
 
-Every pixel descripes an average results for:
+Every pixel describes an average results for:
 * 10000 steps,
 * 1000 as population size,
 * 0.001 mutation probability
