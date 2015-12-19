@@ -83,8 +83,11 @@ We want to algorithm described above fit to be used by [http://www.scalamas.agh.
 
 In basic implementation it uses "Arena" to manage individuals meetings. Individuals are situated on line and every one joins to the Arena. What we want to add to this implementation is to keep individuals in a grid and create more Arenas - one for part of a grid.
 
+### Basic implementation:
+
 [[images/basic_impl.PNG]]
-Basic implementation
+
+
+### 2D implementation
 
 [[images/enhanced_impl.PNG]]
-2D implementation
