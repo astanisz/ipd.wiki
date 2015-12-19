@@ -24,7 +24,11 @@ Algorithm is based on http://www.evolbio.mpg.de/~garcia/preprints/11.pdf paper.
 
 Creates initial population. Every player is created with a default strategy **Always Defect.**
 
-#### 2. play_repeated_game()
+#### 2. match_players()
+
+Matches players into pairs - every player on the odd position is matched with his right side neighbour.
+
+#### 3. play_repeated_game()
 
 Plays a repeated game. First round is always played, next is played with a probability **&delta;**. 
 Used payoff matrix (per one round):
@@ -34,11 +38,11 @@ Used payoff matrix (per one round):
 **Cooperate** | 2  | 0
 **Defect** | 3  | 1
 
-#### 3. reproduction()
+#### 4. reproduction()
 
-Individuals for next generation are created in pairs. For the first individual in pair, every player from a parent population can be a parent with a probability proportional to payoff. With probability **&alpha;** a parent of the first individual can be also a parent of the second individual. With probability **1-&alpha;** parent of the second individual is chosen analogously as for the first one.
+Individuals for next generation are created in pairs. For the first individual in pair, every player from a parent population can be a parent with a probability proportional to payoff. With probability **&alpha;** a parent of the first individual is also a parent of the second individual. With probability **1-&alpha;** parent of the second individual is chosen analogously as for the first one.
 
-#### 4. mutation()
+#### 5. mutation()
 
 Mutates players' strategies. Strategy is represented as finite state machine. During mutation state can be either added or deleted with equal probability, except strategy with one state - then state is added.
 
@@ -55,9 +59,18 @@ Every pixel describes an average results for:
 * 0.001 mutation probability
 
 ### Average payoffs
-<img src="/astanisz/ipd/wiki/images/alpha02delta02.jpg" align="left" height="33%" width="33%" >
-<img src="/astanisz/ipd/wiki/images/alpha031_delta031" align="left" height="33%" width="33%" >
-<img src="/astanisz/ipd/wiki/images/alpha02_delta055.jpg" align="left" height="33%" width="33%" >
 
-<img src="/astanisz/ipd/wiki/images/alpha05delta08.jpg" align="left" height="50%" width="50%" >
-<img src="/astanisz/ipd/wiki/images/alpha035delta08.jpg" align="left" height="50%" width="50%" >
+Results of simulations with parameters:
+
+* 200 as population size
+* 100000 steps
+* 0.001 mutation probability
+
+<img src="/astanisz/ipd/wiki/images/alpha02delta02.jpg" align="left" height="45%" width="45%" >
+<img src="/astanisz/ipd/wiki/images/alpha031_delta031.jpg" align="left" height="45%" width="45%" >
+
+
+ <img src="/astanisz/ipd/wiki/images/alpha02delta055.jpg"  height="45%" width="45%" > 
+
+<img src="/astanisz/ipd/wiki/images/alpha05delta08.jpg" align="left" height="50%" width="45%" >
+<img src="/astanisz/ipd/wiki/images/alpha035delta08.jpg" align="left" height="50%" width="45%" >
