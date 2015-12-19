@@ -66,11 +66,25 @@ Results of simulations with parameters:
 * 100000 steps
 * 0.001 mutation probability
 
-<img src="/astanisz/ipd/wiki/images/alpha02delta02.jpg" align="left" height="45%" width="45%" >
-<img src="/astanisz/ipd/wiki/images/alpha031_delta031.jpg" align="left" height="45%" width="45%" >
+<img src="/astanisz/ipd/wiki/images/alpha02delta02.jpg" align="left" height="47%" width="47%" >
+<img src="/astanisz/ipd/wiki/images/alpha031_delta031.jpg" align="left" height="47%" width="47%" >
 
 
- <img src="/astanisz/ipd/wiki/images/alpha02delta055.jpg"  height="45%" width="45%" > 
+ <img src="/astanisz/ipd/wiki/images/alpha02delta055.jpg"  height="47%" width="47%" > 
 
-<img src="/astanisz/ipd/wiki/images/alpha05delta08.jpg" align="left" height="50%" width="45%" >
-<img src="/astanisz/ipd/wiki/images/alpha035delta08.jpg" align="left" height="50%" width="45%" >
+<img src="/astanisz/ipd/wiki/images/alpha05delta08.jpg" align="left" height="47%" width="47%" >
+<img src="/astanisz/ipd/wiki/images/alpha035delta08.jpg" align="left" height="47%" width="47%" >
+
+
+
+# **2D idea**
+
+We want to algorithm described above fit to be used by [http://www.scalamas.agh.edu.pl/](scala-mas). This platform is designed for concurrent simulations. 
+
+In basic implementation it uses "Arena" to manage individuals meetings. Individuals are situated on line and every one joins to the Arena. What we want to add to this implementation is to keep individuals in a grid and create more Arenas - one for part of a grid.
+
+![](images/basic_impl.PNG)
+Basic implementation
+
+![](images/enhanced_impl.png)
+2D implementation
