@@ -79,8 +79,12 @@ Results of simulations with parameters:
 
 # **2D idea**
 
-We want to fit algorithm described above to be used by [http://www.scalamas.agh.edu.pl/](scala-mas). This platform is designed for concurrent simulations. In basic implementation it uses "Arena" to manage individuals meetings. Individuals are situated on line and every one joins to the Arena. What we want to add to this implementation is to keep individuals in a grid and create more Arenas - one for part of a grid.
+We want to algorithm described above fit to be used by [http://www.scalamas.agh.edu.pl/](scala-mas). This platform is designed for concurrent simulations. 
 
-![](images/basic_impl.png)
+In basic implementation it uses "Arena" to manage individuals meetings. Individuals are situated on line and every one joins to the Arena. What we want to add to this implementation is to keep individuals in a grid and create more Arenas - one for part of a grid.
+
+![](images/basic_impl.PNG)
+Basic implementation
 
 ![](images/enhanced_impl.png)
+2D implementation
