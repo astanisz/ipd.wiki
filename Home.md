@@ -83,6 +83,7 @@ Results of simulations with parameters:
 We want to algorithm described above fit to be used by [http://www.scalamas.agh.edu.pl/](scala-mas). This platform is designed for concurrent simulations. 
 
 In basic implementation it uses "Arena" to manage individuals meetings. Individuals are situated on line and every one joins to the Arena. What we want to add to this implementation is to keep individuals in a grid and create more Arenas - one for part of a grid.
+ There will be no problem with comunication between Arenas - to reproduction we need only individual's right side neighbour - it will be in the same Arena.
 
 ### Basic implementation:
 
